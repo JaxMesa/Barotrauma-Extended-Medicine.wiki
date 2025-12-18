@@ -143,6 +143,6 @@ If you noticed mistake, report it in issues.
 
 # Clothes
 ## Belts
-<img width="64" height="64" alt="medBelt" src="https://github.com/user-attachments/assets/4f713ed5-3a16-44c0-b4ce-b0cd294c0eee" /> <br>
 ### Medical Belt
+<img width="64" height="64" alt="medBelt" src="https://github.com/user-attachments/assets/4f713ed5-3a16-44c0-b4ce-b0cd294c0eee" /> <br>
 **Recipe:** 2x Organic Fiber <br>
