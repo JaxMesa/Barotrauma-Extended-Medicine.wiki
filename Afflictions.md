@@ -30,6 +30,12 @@ _"Fever the troublemaker. Increases while affected by flu. Does not go away on i
 **Triggers:** Flu. The more flu you have, the more fever you gain. <br>
 **Cure:** Vitamins
 
+## Blood Poisoning
+<img width="128" height="128" alt="charDirtyBlood" src="https://github.com/user-attachments/assets/34c72e02-d3a2-4a96-a599-930f7ed2bee8" /> <br>
+_"A result of wrong used donor blood."_ <br>
+**Triggers:** Failed apply attempt (medical skill <55) <br>
+**Cure:** Vanilla blood pack(not saline!).
+
 ## Cancer
 <img width="128" height="128" alt="charInnerDeadly" src="https://github.com/user-attachments/assets/438a2030-0c8a-49e8-ba48-3a3c03f8e926" /> <br>
 _"A long-term disease with debuffs and eventual death. Lasts for somewhat 20 minutes and can be accelerated by radiation sickness."_ <br>
