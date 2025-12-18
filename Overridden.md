@@ -4,7 +4,7 @@ Here is listed stuff which was overridden by my Extended Medicine.
 * Additionally heals flu and gives flu resistance
 
 ## Blood Pack
-* Heals blood poisoning
+* Additionally heals blood poisoning
 
 ## Liquid Oxygenite
 * Craft added: 2x Reagent, 1x Stabilozine
