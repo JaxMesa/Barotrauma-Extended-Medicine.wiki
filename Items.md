@@ -107,11 +107,15 @@ If you noticed mistake, report it in issues.
 **Skill required** <br>
 * For craft: 15 <br>
 
+**Extraction:** By deconstructing Raptor Bane
+
 ### Vitamin Powder
 <img width="64" height="64" alt="powderVTM" src="https://github.com/user-attachments/assets/dc4e4c17-650f-41b2-af08-df8add052bb7" /> <br>
 **Recipe:** 1x Potassium, 1x Chlorine <br>
 **Skill required** <br>
 * For craft: 15 <br>
+
+**Extraction:** By deconstructing Creeping Orange
 
 ## Tubes
 ### Reagent
