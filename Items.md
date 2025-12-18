@@ -83,8 +83,9 @@ If you noticed mistake, report it in issues.
 **Skill required** <br>
 * For craft: 15 <br>
 * For use: 45
-<img width="64" height="64" alt="bloodpackOrange" src="https://github.com/user-attachments/assets/2f95199a-18b6-4efd-bd8e-a1926f6781fa" /> <br>
+
 ### Vitamin Solution
+<img width="64" height="64" alt="bloodpackOrange" src="https://github.com/user-attachments/assets/2f95199a-18b6-4efd-bd8e-a1926f6781fa" /> <br>
 **Recipe:** 2x Donor Blood Pack, 3x Vitamin Powder, 1x Fentanyl, 2x Liquid Plasma, 2x Elastin <br>
 **Skill required** <br>
 * For craft: 50 <br>
@@ -99,50 +100,49 @@ If you noticed mistake, report it in issues.
 
 # Materials
 ## Powders
-**Recipe:** <br>
-**Skill required** <br>
-* For craft: xx <br>
-* For use: xx 
 
 ### Antibiotic Powder
-**Recipe:** <br>
+<img width="64" height="64" alt="powderATE" src="https://github.com/user-attachments/assets/ee9f558c-8e4b-4972-985c-018f61cd4484" /> <br>
+**Recipe:** 1x Chlorine, 1x Calcium <br>
 **Skill required** <br>
-* For craft: xx <br>
-* For use: xx
+* For craft: 15 <br>
 
 ### Vitamin Powder
-**Recipe:** <br>
+<img width="64" height="64" alt="powderVTM" src="https://github.com/user-attachments/assets/dc4e4c17-650f-41b2-af08-df8add052bb7" /> <br>
+**Recipe:** 1x Potassium, 1x Chlorine <br>
 **Skill required** <br>
-* For craft: xx <br>
-* For use: xx
+* For craft: 15 <br>
 
 ## Tubes
 ### Reagent
-**Recipe:** <br>
+<img width="64" height="64" alt="sampleBlue" src="https://github.com/user-attachments/assets/e852e38d-8b7c-4432-8f1f-56cd4c6e18b8" /> <br>
+**Recipe:** 1x Chlorine, 1x Magnesium <br>
 **Skill required** <br>
-* For craft: xx <br>
-* For use: xx
+* For craft: 20 <br>
 
 ### Liquid Plasma
-**Recipe:** <br>
+<img width="64" height="64" alt="sampleViolet" src="https://github.com/user-attachments/assets/c2efeb98-c87c-4f58-aaab-d8b27d3d741d" /> <br>
+**Recipe:** 1x Swim Bladder, 1x Phosphorus, 2x Iron, 1x Reagent <br>
 **Skill required** <br>
-* For craft: xx <br>
-* For use: xx
+* For craft: 30 <br>
 
 ## Other
-### Blood Sample
-**Recipe:** <br>
-**Skill required** <br>
-* For craft: xx <br>
-* For use: xx
 
 ### Empty Syringe
-**Recipe:** <br>
+<img width="64" height="64" alt="syringeEmpty" src="https://github.com/user-attachments/assets/55d1e8ed-59c8-4673-bba0-ba4acbfcee98" /> <br>
+**Recipe:** 1x Iron, 1x Aluminium <br>
 **Skill required** <br>
-* For craft: xx <br>
-* For use: xx
+* For craft: 15 <br>
+* For use: 30
+
+### Blood Sample
+<img width="64" height="64" alt="syringeRed" src="https://github.com/user-attachments/assets/65e0d4ea-228f-4370-9c0a-184a4ab1e17b" /> <br>
+**Recipe:** None. **Use** empty syringe on living creatures. <br>
+**Skill required** <br>
+* For craft: - <br>
 
 # Clothes
 ## Belts
+<img width="64" height="64" alt="medBelt" src="https://github.com/user-attachments/assets/4f713ed5-3a16-44c0-b4ce-b0cd294c0eee" /> <br>
 ### Medical Belt
-**Recipe:** <br>
+**Recipe:** 2x Organic Fiber <br>
