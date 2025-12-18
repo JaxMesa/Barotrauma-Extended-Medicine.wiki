@@ -22,7 +22,7 @@ _"A negative side affect which worsens player's well being over time by giving d
 <img width="128" height="128" alt="charHeadDrop" src="https://github.com/user-attachments/assets/bb8b193e-1555-4cd1-98e8-c279325f71a7" /> <br>
 _"A common flu that can be caught while being exposed to water."_ <br>
 **Triggers:** 5% chance to catch flu for every 30 to 60 secs while exposed to water, independent whether player is in diving suit or not. <br>
-**Cure:** Antibiotic Pills or Broad-Spectrum Antibiotics
+**Cure:** Antibiotics or Broad-Spectrum Antibiotics
 
 ### Fever
 <img width="128" height="128" alt="charFever" src="https://github.com/user-attachments/assets/9c3b2fca-0f56-47eb-b1eb-09e1388250f2" /> <br>
