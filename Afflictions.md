@@ -14,7 +14,7 @@ _"Severe bleeding that can be caused by almost any type of damage."_ <br>
 ## Pain
 <img width="128" height="128" alt="charBrokenHead" src="https://github.com/user-attachments/assets/d75fe03c-7226-4e62-b307-6a2b0e2c02ae" /> <br>
 _"A negative side affect which worsens player's well being over time by giving different debuffs. Is not lethal on itself."_ <br>
-**Triggers:** Severe bleeding and severe injury continuously give Pain. The more triggers you have, the faster it progresses. <br>
+**Triggers:** Severe Bleeding, Severe Injury and Pain(when at 90% progressed) continuously give Pain. The more triggers you have, the faster it progresses. <br>
 **Cure:** Adrenaline to win time/slow down progress and treat the cause.
 
 # Diseases
@@ -26,7 +26,7 @@ _"A common flu that can be caught while being exposed to water."_ <br>
 
 ### Fever
 <img width="128" height="128" alt="charFever" src="https://github.com/user-attachments/assets/9c3b2fca-0f56-47eb-b1eb-09e1388250f2" /> <br>
-_"Fever the troublemaker. Increases while affected by flu. Does not go away on itself."_ <br>
+_"Fever the troublemaker. Increases while affected by flu. Does not go away on itself. On last stage gives Pain."_ <br>
 **Triggers:** Flu. The longer flu you have, the more fever you gain. <br>
 **Cure:** Vitamins
 
