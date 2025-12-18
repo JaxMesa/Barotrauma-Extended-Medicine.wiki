@@ -1,7 +1,7 @@
 Here is listed stuff which was overridden by my Extended Medicine.
 
 ## Broad-Spectrum Antibiotics
-* Now heal flu and give flu resistance
+* Additionally heals flu and gives flu resistance
 
 ## Blood Pack
 * Heals blood poisoning
