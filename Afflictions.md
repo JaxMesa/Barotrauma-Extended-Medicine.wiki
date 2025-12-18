@@ -15,7 +15,7 @@ _"Severe bleeding that can be caused by almost any type of damage."_ <br>
 <img width="128" height="128" alt="charBrokenHead" src="https://github.com/user-attachments/assets/d75fe03c-7226-4e62-b307-6a2b0e2c02ae" /> <br>
 _"A negative side affect which worsens player's well being over time by giving different debuffs. Is not lethal on itself."_ <br>
 **Triggers:** Severe bleeding and severe injury. <br>
-**Cure:** Treat the cause.
+**Cure:** Adrenaline and/or treat the cause.
 
 # Diseases
 ## Flu
