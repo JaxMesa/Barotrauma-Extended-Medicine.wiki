@@ -51,5 +51,5 @@ _"Longterm disease that is caused by bites and only if player already have 20 da
 ## Psychotic Shock
 <img width="128" height="128" alt="charSilk" src="https://github.com/user-attachments/assets/b9337773-19dd-4721-9ce5-ad60bce53a56" /> <br>
 _"A lethal side effect of psychosis."_ <br>
-**Triggers:** Psychosis <br>
+**Triggers:** >=25 Psychosis <br>
 **Cure:** Antipsychotic Pills and/or treat the cause
