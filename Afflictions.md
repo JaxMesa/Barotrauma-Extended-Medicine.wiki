@@ -53,3 +53,8 @@ _"Long term disease that is caused by bites. Is lethal, but the more player has 
 _"A lethal side effect of psychosis."_ <br>
 **Triggers:** While Psychosis is >=25, gain Psychotic Shock. <br>
 **Cure:** Ethanol, Antipsychotic Pills and/or treat the cause
+
+# Buffs
+## Enhanced Oxygenation
+<img width="200" height="200" alt="buffO2" src="https://github.com/user-attachments/assets/af36cf37-c056-46aa-b7af-305a549333cd" /> <br>
+**Triggers:** Chemical Oxygen(Medicine)
