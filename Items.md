@@ -69,12 +69,27 @@ If you noticed mistake, report it in issues.
 * For craft: 64 <br>
 * For use: 50
 
-### Adixil
+### Reductorin
 <img width="64" height="64" alt="syringeRE" src="https://github.com/user-attachments/assets/8c8ba440-8b42-4c74-bb5a-c727cc44e47c" /> <br>
 **Recipe:** 1x Blood Sample, 1x Reagent, 1x Stabilozine <br>
 **Skill required** <br>
 * For craft: 23 <br>
 * For use: 40
+
+### Hemofusive Acid
+<img width="64" height="64" alt="syringeAcid" src="https://github.com/user-attachments/assets/c22ada8d-f60f-4d87-aac8-cef1633d1f3e" /> <br>
+**Recipe:** 1x Sulphuric Acid, 1x Stabilozine , 2x Reagent<br>
+**Skill required** <br>
+* For craft: 20 <br>
+* For use: 28
+
+### Sobrix
+<img width="64" height="64" alt="syringeAntidrunk" src="https://github.com/user-attachments/assets/f928462d-650d-43c8-af34-e35e2565b19e" /> <br>
+**Recipe:** 1x Ethanol, 1x Stabilozine , 2x Reagent <br>
+**Skill required** <br>
+* For craft: 16 <br>
+* For use: 24
+
 
 ## Fluid Packs
 ### Donor Blood Pack
@@ -144,9 +159,3 @@ If you noticed mistake, report it in issues.
 **Recipe:** None. **Use** empty syringe on living creatures. <br>
 **Skill required** <br>
 * For craft: - <br>
-
-# Clothes
-## Belts
-### Medical Belt
-<img width="64" height="64" alt="medBelt" src="https://github.com/user-attachments/assets/4f713ed5-3a16-44c0-b4ce-b0cd294c0eee" /> <br>
-**Recipe:** 2x Organic Fiber <br>
