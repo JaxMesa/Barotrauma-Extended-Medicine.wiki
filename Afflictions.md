@@ -57,4 +57,5 @@ _"A lethal side effect of psychosis."_ <br>
 # Buffs
 ## Enhanced Oxygenation
 <img width="200" height="200" alt="buffO2" src="https://github.com/user-attachments/assets/af36cf37-c056-46aa-b7af-305a549333cd" /> <br>
+_"The patient's blood is saturated with oxygen-rich compounds, significantly reducing oxygen consumption for a limited time."_
 **Triggers:** Chemical Oxygen(Medicine)
